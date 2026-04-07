@@ -8,7 +8,6 @@
 
 ### 2. Install Dependencies
 ```bash
-cd d:\.NET\task-management-frontend
 npm install
 ```
 
