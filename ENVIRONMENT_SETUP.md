@@ -28,6 +28,7 @@ This will install:
 - **React 19** - UI library
 - **TypeScript** - Type checking
 - **Tailwind CSS** - Styling
+- **Kendo React UI** - Professional UI components
 - **Axios** - HTTP client
 - **React Hook Form** - Form management
 - **Zustand** - State management
@@ -73,6 +74,9 @@ Output should show:
 
 Open your browser and navigate to:
 - **Home**: http://localhost:3000
+- **Login**: http://localhost:3000/login
+- **Register**: http://localhost:3000/register
+- **Dashboard**: http://localhost:3000/dashboard
 - **Users**: http://localhost:3000/users
 - **Projects**: http://localhost:3000/projects
 - **Tasks**: http://localhost:3000/tasks

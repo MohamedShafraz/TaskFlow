@@ -1,16 +1,18 @@
 # Task Management Frontend
 
-A modern, production-ready Next.js frontend for the Task Management API built with TypeScript, Tailwind CSS, React Hook Form, and Zustand state management.
+A modern, production-ready Next.js frontend for the Task Management system with Kendo UI components, complete authentication system, and comprehensive error handling.
 
-## Features
+## ✨ Features
 
-- 🎨 **Modern UI** with Tailwind CSS
-- 📝 **Form Validation** with React Hook Form
-- 🔄 **State Management** with Zustand
-- 🎯 **Type-Safe** with TypeScript
-- 📱 **Responsive Design** for all devices
-- 🚀 **Server Components** with App Router
-- 🔌 **RESTful API Integration** with Axios
+- 🔐 **Authentication System** - Complete login/register with persistent state
+- 🎨 **Kendo UI Components** - Professional UI library integration  
+- 🛡️ **Error Boundary** - Network error handling without disrupting UX
+- 📝 **Form Validation** - Kendo TextBox components with real-time validation
+- 🔄 **State Management** - Zustand for auth, users, projects, tasks
+- 🎯 **Type-Safe** - Full TypeScript support
+- 📱 **Responsive Design** - Mobile-first approach
+- 🚀 **Next.js 13+** - App Router with Server Components
+- 🌙 **Dark Mode** - Gradient dark theme with Tailwind CSS
 
 ## Project Structure
 
@@ -58,7 +60,7 @@ src/
 ### Prerequisites
 
 - Node.js 18+ or npm 10+
-- Task Management API running on `http://localhost:5000`
+- Task Management API (optional - demo mode available)
 
 ### Installation Steps
 
@@ -72,7 +74,7 @@ src/
    npm install
    ```
 
-3. **Configure API URL** (if different from default):
+3. **Configure API URL** (if using backend):
    - Edit `.env.local`:
    ```env
    NEXT_PUBLIC_API_URL=http://localhost:5000/api
@@ -85,8 +87,44 @@ src/
 
 5. **Open your browser:**
    - Navigate to `http://localhost:3000`
+   - Default demo credentials: `demo@example.com` / `demo123`
 
-## Available Pages
+## 🔐 Authentication Flow
+
+### Pages
+- **Login** (`/login`) - Sign in with email/password
+- **Register** (`/register`) - Create new account
+- **Dashboard** (`/dashboard`) - Landing page after login
+- **Protected Routes** - Users, Projects, Tasks redirect to login if not authenticated
+
+### Features
+- ✅ Form validation with real-time feedback
+- ✅ Mock authentication (ready to connect to API)
+- ✅ Persistent session (localStorage)
+- ✅ Auto-logout functionality
+- ✅ Error messages display
+
+## 🛡️ Error Handling
+
+### Error Boundary
+Automatically catches and displays:
+- **Network Errors** - Connection failures, timeouts
+- **Application Errors** - React component crashes
+- **Recovery** - "Refresh Page" button for user recovery
+
+### Error Display
+- User-friendly messages without disrupting workflow
+- Distinguishes between error types
+- Provides clear action items (refresh, retry)
+
+## 🎨 Kendo UI Components
+
+- **TextBox** - Form inputs with styling
+- **Button** - Action buttons with loading states
+- **Loader** - Loading indicators
+- **Kendo Theme** - Professional default theme
+
+## 🔄 Available Pages
 
 ### Home Page (`/`)
 - Dashboard with quick links to Users, Projects, and Tasks
