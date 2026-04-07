@@ -1,26 +1,40 @@
+"use client";
+
 import Link from "next/link";
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { useAuthStore } from "@/lib/store/authStore";
 
 export default function Home() {
+  const router = useRouter();
+  const { isAuthenticated } = useAuthStore();
+
+  useEffect(() => {
+    if (isAuthenticated) {
+      router.push("/dashboard");
+    }
+  }, [isAuthenticated, router]);
+
   const features = [
     {
       icon: "👥",
       title: "Users",
       description: "Manage team members and handle user assignments efficiently",
-      href: "/users",
+      href: "/login",
       color: "from-blue-500 to-blue-600",
     },
     {
       icon: "📋",
       title: "Projects",
       description: "Create and organize projects with status tracking and timelines",
-      href: "/projects",
+      href: "/login",
       color: "from-purple-500 to-purple-600",
     },
     {
       icon: "✅",
       title: "Tasks",
       description: "Track tasks with priorities, status, and deadline management",
-      href: "/tasks",
+      href: "/login",
       color: "from-pink-500 to-pink-600",
     },
   ];
@@ -47,7 +61,7 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
-                href="/tasks"
+                href="/login"
                 className="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all duration-300 transform hover:scale-105"
               >
                 Get Started
@@ -119,7 +133,7 @@ export default function Home() {
             Start managing your tasks and projects with TaskFlow today.
           </p>
           <Link
-            href="/tasks"
+            href="/login"
             className="inline-flex items-center px-8 py-4 rounded-lg bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300 transform hover:scale-105"
           >
             Launch TaskFlow

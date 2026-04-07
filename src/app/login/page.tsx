@@ -150,7 +150,7 @@ export default function LoginPage() {
           </div>
         </form>
 
-        {/* Demo Credentials */}
+        {/* Demo Credentials
         <div className="mt-6 p-4 bg-slate-700/50 rounded-lg border border-slate-600">
           <p className="text-slate-300 text-xs font-semibold mb-2">
             🔍 Demo Credentials:
@@ -161,7 +161,7 @@ export default function LoginPage() {
           <p className="text-slate-400 text-xs">
             Password: <span className="text-slate-200">demo123</span>
           </p>
-        </div>
+        </div> */}
       </div>
     </div>
   );
